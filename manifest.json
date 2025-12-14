@@ -1,0 +1,13 @@
+{
+     "manifest_version": 3,
+     "name": "YT Music Auto Click",
+     "version": "1.0.0",
+     "description": "Auto-clicks the continue button when the YT Music error overlay appears.",
+     "content_scripts": [
+          {
+               "matches": ["https://music.youtube.com/*"],
+               "js": ["content.js"],
+               "run_at": "document_idle"
+          }
+     ]
+}
